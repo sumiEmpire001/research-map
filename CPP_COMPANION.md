@@ -1,0 +1,2 @@
+## C++ companion
+This C++11 component verifies evidence quote offsets against exact source bytes. Offsets are UTF-8 byte offsets, not Python Unicode code-point indexes; callers must convert offsets across runtimes. It does not verify source authenticity, hashes, URLs, or claim truth. The Python graph, database, import/export and HTML report remain authoritative.
